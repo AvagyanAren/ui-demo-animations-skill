@@ -1,6 +1,6 @@
 # UI Demo Animations
 
-**Version 1.0.0** · [Changelog](CHANGELOG.md)
+**Version 1.0.1** · [Changelog](CHANGELOG.md)
 
 **A skill for Claude that turns real app screens into short animated product demos for your website.**
 
@@ -123,7 +123,7 @@ ui-demo-animations/
 │   ├── scene-engine.md           how the stage, windows, camera and swaps work
 │   ├── figma-to-html.md          getting complete screens out of Figma
 │   ├── verification.md           how to test animations without false alarms
-│   └── lessons.md                mistakes to check for before saying "done"
+│   └── lessons.md                common mistakes to check before saying "done"
 └── evals/evals.json              sample requests for trying the skill
 ```
 
@@ -144,7 +144,7 @@ You get `out/my-screen.html` and `out/my-screen.css`. The font is set to Manrope
 
 ## Versions
 
-This project uses [semantic versioning](https://semver.org): `MAJOR.MINOR.PATCH`. See [CHANGELOG.md](CHANGELOG.md) for what changed. To install a specific version, use its tag, for example `npx skills add AvagyanAren/ui-demo-animations-skill#v1.0.0` (if your CLI version does not support tags, download that release from the Releases page).
+This project uses [semantic versioning](https://semver.org): `MAJOR.MINOR.PATCH`. See [CHANGELOG.md](CHANGELOG.md) for what changed. To install a specific version, use its tag, for example `npx skills add AvagyanAren/ui-demo-animations-skill#v1.0.1` (if your CLI version does not support tags, download that release from the Releases page).
 
 ## Good to know (limits)
 
@@ -172,6 +172,9 @@ Yes. `SKILL.md` is a plain text file. Edit it and keep it short: every extra rul
 ## По-русски
 
 ### Что это
+
+**Версия 1.0.1** · [Что изменилось](CHANGELOG.md)
+
 
 **UI Demo Animations** — skill для Claude, который превращает реальные экраны вашего приложения в короткие анимированные демо для сайта. По интерфейсу двигается курсор: открывает выпадающий список, ставит галочку, нажимает кнопку, и экран реагирует. Вокруг страница получает спокойные микроанимации: элементы появляются при скролле, числа считаются, индикатор активного пункта плавно переезжает.
 
